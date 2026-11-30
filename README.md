@@ -8,3 +8,6 @@ End-to-end benchmark evaluating `MICA_TempFree`, `ModelAngelo`, `EMProt`, `EMode
 3. `03_kaggle_emprot_emodelx_mica/` - Clean Kaggle Dual-T4 notebook for EMProt, EModelX_AF, and MICA_AF3.
 4. `04_evaluation_and_figures/` - Dual-frame metrics, stereochemistry validation, and 300-DPI figure scripts.
 5. `results/`, `figures/`, `metadata/` - Benchmark CSV tables, PNG plots, and target manifests.
+
+## Archived Benchmark Dataset (Zenodo)
+All 7 ground-truth 2026 cryo-EM density maps (`.map`), deposited atomic structures (`.cif`), AlphaFold 3 priors, and 35 predicted models are archived at: https://doi.org/10.5281/zenodo.24694337
