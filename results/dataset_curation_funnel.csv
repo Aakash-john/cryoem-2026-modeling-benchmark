@@ -1,0 +1,6 @@
+Stage,Source_File,Entry_Count
+1. Initial 2026 Cryo-EM Query,candidates_2026.csv,79
+2. Resolution & Quality Filtered,cleaned_candidates_2026.csv,79
+3. MMseqs2 Non-Redundant Clustering,nonredundant_2026.csv,31
+4. Selected Candidate Pool,selected_12_targets.csv,12
+5. Final 7-Target Benchmark Set,benchmark_targets_final.csv,12

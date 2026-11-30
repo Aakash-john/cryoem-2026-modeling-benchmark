@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.map
+*.mrc
+*.zip
+*.tar.gz
+.DS_Store

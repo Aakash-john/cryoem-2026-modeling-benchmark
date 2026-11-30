@@ -1,0 +1,6 @@
+Model,Category,Map_CA_Recall_3A_%,Map_CA_Prec_3A_%,Map_Seq_Recall_3A_%,Map_Mean_CA_Err_A,Completeness_%,Sym_Complex_TM,Sym_Complex_RMSD_A,Mean_Chain_TM,Mean_Chain_RMSD_A
+MICA_TempFree,Template-Free,97.254,96.39,93.28,0.617,96.36,0.95,1.357,0.92,1.404
+ModelAngelo,Template-Free,95.2,99.684,94.064,0.302,88.042,0.877,0.695,0.917,0.599
+EMProt,Template-Free,95.508,99.412,94.956,0.281,74.634,0.724,4.527,0.793,4.273
+EModelX_AF,AF3-Guided,96.22,98.654,93.722,0.61,97.644,0.959,1.701,0.95,1.451
+MICA_AF3,AF3-Guided,96.854,98.756,94.674,0.625,98.184,0.964,2.093,0.953,1.807

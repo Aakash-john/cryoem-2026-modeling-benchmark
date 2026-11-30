@@ -1,0 +1,8 @@
+PDB,EMDB,Res_A,GT_Chains,AF3_Server_Input
+10ED,EMD-75104,1.95,X:51aa; A:596aa,proteinChain:51aa(x1)
+10ND,EMD-75301,2.4,A:203aa; B:124aa,proteinChain:203aa(x1)
+10WC,EMD-75498,2.42,A:172aa; B:172aa; C:172aa; D:172aa; E:172aa; F:172aa,proteinChain:172aa(x6)
+10AC,EMD-75023,2.47,A:402aa; B:402aa; C:402aa,proteinChain:402aa(x3)
+10OY,EMD-75365,2.62,A:253aa; B:252aa; D:33aa,"proteinChain:253aa(x1), proteinChain:33aa(x1)"
+10BX,EMD-75055,2.8,C:356aa; A:356aa,proteinChain:356aa(x2)
+10UP,EMD-75471,2.86,A:363aa; B:363aa,proteinChain:363aa(x2)

@@ -1,0 +1,38 @@
+Folder,Script_Name,Full_Path,Purpose
+scripts,01_find_2026_entries.py,/home/john/mica_benchmark/scripts/01_find_2026_entries.py,Pipeline stage script
+scripts,02_download_fasta.py,/home/john/mica_benchmark/scripts/02_download_fasta.py,Pipeline stage script
+scripts,03_filter_fasta.py,/home/john/mica_benchmark/scripts/03_filter_fasta.py,Pipeline stage script
+scripts,04_check_alignment.py,/home/john/mica_benchmark/scripts/04_check_alignment.py,Pipeline stage script
+scripts,05_cluster_2026_targets.py,/home/john/mica_benchmark/scripts/05_cluster_2026_targets.py,Pipeline stage script
+scripts,06_select_and_download.py,/home/john/mica_benchmark/scripts/06_select_and_download.py,Pipeline stage script
+scripts,07_fetch_cif_and_finalize.py,/home/john/mica_benchmark/scripts/07_fetch_cif_and_finalize.py,Pipeline stage script
+scripts,08_prepare_target_fastas_and_af3.py,/home/john/mica_benchmark/scripts/08_prepare_target_fastas_and_af3.py,Pipeline stage script
+scripts,09_check_json_and_weights.py,/home/john/mica_benchmark/scripts/09_check_json_and_weights.py,Pipeline stage script
+scripts,10_inspect_mica_runner.py,/home/john/mica_benchmark/scripts/10_inspect_mica_runner.py,Pipeline stage script
+scripts,11_setup_mica_env.py,/home/john/mica_benchmark/scripts/11_setup_mica_env.py,Pipeline stage script
+scripts,12_fix_disk_and_env.py,/home/john/mica_benchmark/scripts/12_fix_disk_and_env.py,Pipeline stage script
+scripts,13_finish_mica_pip.py,/home/john/mica_benchmark/scripts/13_finish_mica_pip.py,Pipeline stage script
+scripts,14_fast_parallel_mica_pip.py,/home/john/mica_benchmark/scripts/14_fast_parallel_mica_pip.py,Pipeline stage script
+scripts,15_strict_resolve_mica_env.py,/home/john/mica_benchmark/scripts/15_strict_resolve_mica_env.py,Pipeline stage script
+scripts,16_finalize_mica_env.py,/home/john/mica_benchmark/scripts/16_finalize_mica_env.py,Pipeline stage script
+scripts,17_verify_mica_now.py,/home/john/mica_benchmark/scripts/17_verify_mica_now.py,Pipeline stage script
+scripts,18_fix_mkl_symbol.py,/home/john/mica_benchmark/scripts/18_fix_mkl_symbol.py,Pipeline stage script
+scripts,19_patch_ijit_and_verify.py,/home/john/mica_benchmark/scripts/19_patch_ijit_and_verify.py,Pipeline stage script
+scripts,20_fix_all_ijit_symbols.py,/home/john/mica_benchmark/scripts/20_fix_all_ijit_symbols.py,Pipeline stage script
+scripts,21_fix_rotary_and_verify.py,/home/john/mica_benchmark/scripts/21_fix_rotary_and_verify.py,Pipeline stage script
+pipeline,00_patch_mica_for_wsl2.py,/home/john/mica_benchmark/pipeline/00_patch_mica_for_wsl2.py,"Stage 0: Patch MICA for WSL2 (3.8 GB RAM, 4 GB VRAM) and PyTorch 1.8.1 / MKL compatibility."
+pipeline,01_query_and_filter_2026.py,/home/john/mica_benchmark/pipeline/01_query_and_filter_2026.py,Stage 1: Query RCSB PDB for 2026 cryo-EM protein entries (<= 4.0 A) and filter non-standard residues.
+pipeline,02_cluster_nonredundant.py,/home/john/mica_benchmark/pipeline/02_cluster_nonredundant.py,Stage 2: Deduplicate 2026 candidates at <=25% sequence identity using MMseqs2.
+pipeline,03_download_maps_and_structures.py,/home/john/mica_benchmark/pipeline/03_download_maps_and_structures.py,Stage 3: Fetch EMDB contour levels and download cryo-EM maps + ground-truth PDB/CIF structures.
+pipeline,04_prepare_mica_and_af3_inputs.py,/home/john/mica_benchmark/pipeline/04_prepare_mica_and_af3_inputs.py,Stage 4: Generate MICA-compliant FASTA files and AlphaFold3 JSON inputs.
+pipeline,05_run_mica_benchmark.py,/home/john/mica_benchmark/pipeline/05_run_mica_benchmark.py,Stage 5: Batch-run MICA structure modeling across all benchmark targets with WSL2-safe resource limits.
+pipeline,06_evaluate_models.py,/home/john/mica_benchmark/pipeline/06_evaluate_models.py,Stage 6: Evaluate predicted MICA all-atom structures against ground-truth PDB/CIF models.
+pipeline,07_analyze_completed_benchmark.py,/home/john/mica_benchmark/pipeline/07_analyze_completed_benchmark.py,Stage 7: Summarize and analyze completed MICA (AF3_struct_free) benchmark targets.
+pipeline,08_symmetry_aware_eval.py,/home/john/mica_benchmark/pipeline/08_symmetry_aware_eval.py,Stage 8: Fast CPU-only symmetry-aware complex and per-chain evaluation for completed models.
+pipeline,09_export_final_report.py,/home/john/mica_benchmark/pipeline/09_export_final_report.py,Stage 9: Export clean Markdown report and updated symmetry-aware plot (CPU-only).
+pipeline,10_pack_colab_bundle.py,/home/john/mica_benchmark/pipeline/10_pack_colab_bundle.py,Stage 10: Package the 7 completed 2026 targets with tool-specific FASTAs for Google Colab.
+pipeline,11_make_af3_batch_json.py,/home/john/mica_benchmark/pipeline/11_make_af3_batch_json.py,Generate a single AlphaFold Server batch JSON for the 7 benchmark targets.
+03_evaluation,audit_and_explain_all.py,/home/john/cryoem_benchmark_report/03_evaluation/audit_and_explain_all.py,Unified 5-model + AF3 benchmark evaluation & figure generation
+03_evaluation,compile_pre_latex_data.py,/home/john/cryoem_benchmark_report/03_evaluation/compile_pre_latex_data.py,Unified 5-model + AF3 benchmark evaluation & figure generation
+03_evaluation,evaluate_all_5_models.py,/home/john/cryoem_benchmark_report/03_evaluation/evaluate_all_5_models.py,Unified 5-model + AF3 benchmark evaluation & figure generation
+03_evaluation,generate_final_report.py,/home/john/cryoem_benchmark_report/03_evaluation/generate_final_report.py,Unified 5-model + AF3 benchmark evaluation & figure generation
