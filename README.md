@@ -17,6 +17,13 @@ End-to-end, zero-leakage benchmark evaluating five automated cryo-EM atomic mode
 
 ---
 
+
+### Visual Highlights
+
+![Master 6-Model Benchmark Scorecard](figures/Fig1_Master_6Model_Heatmap.png)
+
+![Cryo-EM Density Rescue of AlphaFold 3](figures/Fig4_AF3_Rescue_Comparison.png)
+
 ## Master Benchmark Scorecard
 
 | Method | Paradigm | Map Cα Recall @ 3.0 Å | Map Cα Prec. @ 3.0 Å | Seq. Recall @ 3.0 Å | Mean Cα Error | Complex TM (All 7) | Complex TM (Complete 5) | T4 GPU Time / Target |
